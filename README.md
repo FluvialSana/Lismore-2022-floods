@@ -9,7 +9,7 @@ to the February–March 2022 floods.
 
 ## Explore the dashboard
 
-[Open the interactive dashboard](https://FluvialSana.github.io/lismore-2022-floods/)
+https://fluvialsana.github.io/Lismore-2022-floods/ 
 
 ## About the project
 
